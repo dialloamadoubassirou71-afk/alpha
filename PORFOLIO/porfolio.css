@@ -1,0 +1,127 @@
+body{
+    margin: 0%;
+    padding: 0%;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: beige;
+}
+.logo img {
+    width: 200px;
+    height: 150px;
+    border-radius:30%; 
+}
+img{
+    transition: transform 1s;
+}
+img:hover{
+    transform: scale(1.5);
+}
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 39%;
+    margin-top: 20PX;
+}
+ul{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+ul li a{
+ text-decoration: none;
+ font-size: 20px;
+ color: black;
+ background-color: gold;
+ padding: 10px;
+ border-radius: 10px;
+}
+ ul li a:hover{
+    background-color: black;
+    color: gold;
+}
+/* fin HEADER */
+.container img{
+    width: 350px;
+    height: 300px;
+    border-radius: 20%;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:11%;
+}
+.container p{
+     font-size:25px;
+    color: black;
+;   font-family: 'Times New Roman', Times, serif;
+}
+.APROPOS h1{
+    text-align: center;
+}
+.item{
+    display: flex;
+}
+.max{
+    width: 400px;
+    height: 30px;
+    background-color: rgb(14, 13, 13); 
+    border-radius:15px;
+}
+.valeur1{
+    width:95%;
+    height: 30px;
+    background-color: red;
+      border-radius:15px;
+}
+.valeur2{
+    width:60%;
+    height: 30px;
+    background-color:blue;
+      border-radius:15px;
+}
+.valeur3{
+    width:70%;
+    height: 30px;
+    background-color:green;
+      border-radius:15px;
+}
+.valeur4{
+      width:90%;
+    height: 30px;
+    background-color:darkgoldenrod;
+      border-radius:15px;
+}
+.valeur5{
+      width:95%;
+    height: 30px;
+    background-color:orange;
+      border-radius:15px;
+}
+.competence{
+    margin-left:45%;
+}
+a img{
+     width: 50px; 
+    height: 50px;
+ border-radius:90%;
+}
+.contact{
+    margin-left:10%;
+    display:flex;
+    justify-content: center;
+    gap: 500px;x;
+}
+fieldset{
+ background-color: aqua;
+ border-radius:10%;
+ width: 150px;
+ height: 300px;
+}
+ol li {
+    list-style: none;
+}
+ol li :hover {
+ background-color: white;
+ color: black;
+}
